@@ -1,0 +1,15 @@
+{{ partial "header.html" . }}
+      <main>
+        <article>
+          <a class="a-back" href="{{ "ai/" | relURL }}">← all AI notes</a>
+          {{ with .Params.note_type }}<div class="a-tag">{{ . }}</div>{{ end }}
+          <h1 class="a-title">{{ .Title | markdownify }}</h1>
+          {{ with .Description }}<p class="a-sub">{{ . }}</p>{{ end }}
+          <div class="a-meta">
+            <span>{{ .Date.Format "2006.01.02" }}</span>
+          </div>
+          <p class="ai-notice">This note is completely AI-generated. Check it before you rely on it.</p>
+          <div class="a-body">{{ .Content }}</div>
+        </article>
+      </main>
+{{ partial "footer.html" . }}

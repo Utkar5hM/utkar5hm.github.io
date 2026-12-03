@@ -1,0 +1,18 @@
+{{ partial "header.html" . }}
+      <main>
+        <h2 class="page-title">{{ .Title }}</h2>
+        <p class="ai-notice">Everything in this section is completely AI-generated. Check it before you rely on it.</p>
+        <ul class="posts">
+          {{ range .Pages.ByDate.Reverse }}
+          <li>
+            <span class="p-date">{{ .Date.Format "2006.01.02" }}</span>
+            <span class="p-main">
+              <span class="p-title"><a href="{{ .RelPermalink }}">{{ .Title | markdownify }}</a></span>
+              {{ with .Params.description }}<span class="p-desc">{{ . }}</span>{{ end }}
+              {{ with .Params.note_type }}<span class="p-tag">{{ . }}</span>{{ end }}
+            </span>
+          </li>
+          {{ end }}
+        </ul>
+      </main>
+{{ partial "footer.html" . }}

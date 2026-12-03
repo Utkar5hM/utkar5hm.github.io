@@ -20,9 +20,12 @@ menu:
     - name: Posts
       url: "post/"
       weight: 2
+    - name: AI Notes
+      url: "ai/"
+      weight: 3
     - name: Categories
       url: "categories/"
-      weight: 3
+      weight: 4
     # - name: Portfolio
     #   url: "portfolio/"
     #   weight: 4
