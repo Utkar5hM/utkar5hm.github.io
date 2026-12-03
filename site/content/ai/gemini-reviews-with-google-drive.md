@@ -1,5 +1,5 @@
 ---
-title: "Maximize Your agy Usage: Offload Code Reviews to Web Gemini"
+title: "Maximize agy Usage: Offload Code Reviews to Web Gemini"
 date: '2026-12-03'
 description: "Review diffs in Gemini on the web and keep your Antigravity (agy) session for building."
 note_type: trick
