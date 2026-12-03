@@ -405,3 +405,14 @@ iframe { max-width: 100%; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ── AI notes ── */
+.ai-notice {
+  font-family: var(--font-mono);
+  font-size: .76rem;
+  color: var(--muted);
+  border-left: 2px solid var(--accent);
+  background: var(--bg-elev);
+  padding: .6rem .9rem;
+  margin: 0 0 1.4rem;
+}
