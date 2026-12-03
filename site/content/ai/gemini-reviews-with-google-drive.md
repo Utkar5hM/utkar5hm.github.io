@@ -1,5 +1,5 @@
 ---
-title: Send code reviews to Gemini through Google Drive
+title: "agy Builds, Web Gemini Roasts: Code Reviews via Google Drive"
 date: '2026-12-03'
 description: "Review diffs in Gemini on the web and keep your Antigravity (agy) session for building."
 note_type: trick
